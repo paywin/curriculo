@@ -1,0 +1,148 @@
+ :root{
+      --azul: #1f3e78;     
+      --azul2:#213b73;     
+      --ciano:#2ec9c7;      
+      --cinza:#6b7280;
+      --preto:#111827;
+      --branco:#ffffff;
+    }
+
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:#f2f2f2;
+      color:var(--preto);
+    }
+
+    .cv{
+      max-width: 980px;
+      margin: 20px auto;
+      background: var(--branco);
+      display:flex;
+      box-shadow: 0 10px 25px rgba(0,0,0,.15);
+      overflow:hidden;
+    }
+
+    .esq{
+      width: 38%;
+      background: var(--azul);
+      color: var(--branco);
+      padding-bottom: 28px;
+    }
+    .dir{
+      width: 62%;
+      background: var(--branco);
+      padding: 22px 26px;
+    }
+
+    .foto{
+      width:100%;
+      height: 270px;
+      background: rgba(255,255,255,.08);
+      overflow:hidden;
+    }
+    .foto img{
+      width:100%;
+      height:100%;
+      object-fit: cover;
+      display:block;
+    }
+
+    .nome-bloco{
+      padding: 18px 22px 10px;
+    }
+    .nome{
+      color: var(--ciano);
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.0;
+      margin: 0 0 8px 0;
+    }
+    .cargo{
+      margin: 0 0 14px 0;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.90);
+    }
+
+    .tit-esq{
+      margin: 18px 22px 8px;
+      color: var(--ciano);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .txt-esq{
+      margin: 0 22px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: rgba(255,255,255,.88);
+    }
+    .lista-esq{
+      margin: 0 22px;
+      padding-left: 18px;
+      font-size: 13px;
+      line-height: 1.7;
+      color: rgba(255,255,255,.88);
+    }
+    .lista-esq li{ margin: 2px 0; }
+
+    .barra{
+      background: var(--azul2);
+      color: var(--ciano);
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 13px;
+      padding: 10px 14px;
+      margin: 10px 0 14px;
+    }
+
+    .sec-dir{
+      margin-bottom: 26px;
+    }
+    .acad{
+      color: var(--ciano);
+      font-size: 15px;
+      line-height: 1.35;
+      font-weight: 700;
+    }
+    .cursando{
+      margin-top: 8px;
+      font-weight: 900;
+      color: var(--preto);
+      letter-spacing: 1px;
+    }
+
+    .subtit{
+      color: var(--ciano);
+      font-weight: 800;
+      font-size: 15px;
+      margin: 18px 0 10px;
+    }
+
+    .lista-dir{
+      margin: 0;
+      padding-left: 18px;
+      color: var(--cinza);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .contatos{
+      color: var(--cinza);
+      font-size: 13px;
+      line-height: 1.6;
+      margin-top: 8px;
+    }
+
+    @media (max-width: 820px){
+      .cv{ flex-direction: column; }
+      .esq, .dir{ width:100%; }
+      .foto{ height: 240px; }
+      .nome{ font-size: 36px; }
+    }
